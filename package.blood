@@ -1,0 +1,4 @@
+Package {
+    name: "aviation_regulations"
+    entry: "aviation_regulations.main"
+}

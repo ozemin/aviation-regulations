@@ -1,0 +1,118 @@
+namespace aviation_regulations
+
+priv fn say(text: str) -> () needs { std.sys.Stdio } fails { std.sys.IoError } {
+    std.sys.Stdio.write_out(text)?
+    std.sys.Stdio.write_out("\n\n")?
+}
+
+pub fn main() fails { std.sys.IoError } {
+    provide { std.sys.Host } {
+        say("CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION")?
+        say("SUBCHAPTER A—DEFINITIONS AND GENERAL REQUIREMENTS")?
+        part_1()?
+        part_3()?
+        part_5()?
+        say("SUBCHAPTER B—PROCEDURAL RULES")?
+        part_11()?
+        part_13()?
+        part_14()?
+        part_15()?
+        part_16()?
+        part_17()?
+        say("SUBCHAPTER C—AIRCRAFT")?
+        part_21()?
+        part_22()?
+        part_23()?
+        part_25()?
+        part_26()?
+        part_27()?
+        part_29()?
+        part_31()?
+        part_33()?
+        part_34()?
+        part_35()?
+        part_36()?
+        part_38()?
+        part_39()?
+        part_43()?
+        part_45()?
+        part_47()?
+        part_48()?
+        part_49()?
+        say("PARTS 50-59 [RESERVED]")?
+        say("SUBCHAPTER D—AIRMEN")?
+        part_60()?
+        part_61()?
+        part_63()?
+        part_65()?
+        part_67()?
+        part_68()?
+        say("SUBCHAPTER E—AIRSPACE")?
+        part_71()?
+        part_73()?
+        say("PART 75 [RESERVED]")?
+        part_77()?
+        say("SUBCHAPTER F—AIR TRAFFIC AND GENERAL OPERATING RULES")?
+        part_89()?
+        part_91()?
+        part_93()?
+        part_95()?
+        part_97()?
+        part_99()?
+        part_101()?
+        part_103()?
+        part_105()?
+        say("PART 106 [RESERVED]")?
+        part_107()?
+        say("PARTS 108-109 [RESERVED]")?
+        say("SUBCHAPTER G—AIR CARRIERS AND OPERATORS FOR COMPENSATION OR HIRE: CERTIFICATION AND OPERATIONS")?
+        part_110()?
+        part_111()?
+        say("PARTS 112-116 [RESERVED]")?
+        part_117()?
+        say("PART 118 [RESERVED]")?
+        part_119()?
+        part_120()?
+        part_121()?
+        part_125()?
+        part_129()?
+        part_133()?
+        part_135()?
+        part_136()?
+        part_137()?
+        part_139()?
+        say("SUBCHAPTER H—SCHOOLS AND OTHER CERTIFICATED AGENCIES")?
+        say("PART 140 [RESERVED]")?
+        part_141()?
+        part_142()?
+        say("PART 143 [RESERVED]")?
+        part_145()?
+        part_147()?
+        say("SUBCHAPTER I—AIRPORTS")?
+        part_150()?
+        part_151()?
+        part_152()?
+        part_153()?
+        part_155()?
+        part_156()?
+        part_157()?
+        part_158()?
+        part_161()?
+        part_169()?
+        say("SUBCHAPTER J—NAVIGATIONAL FACILITIES")?
+        part_170()?
+        part_171()?
+        say("SUBCHAPTER K—ADMINISTRATIVE REGULATIONS")?
+        part_183()?
+        part_185()?
+        part_187()?
+        part_189()?
+        part_193()?
+        say("SUBCHAPTER L—OTHER SPECIAL FEDERAL AVIATION REGULATIONS")?
+        part_194()?
+        say("SUBCHAPTER M [RESERVED]")?
+        say("SUBCHAPTER N—WAR RISK INSURANCE")?
+        part_198()?
+        say("PART 199 [RESERVED]")?
+    }
+}
